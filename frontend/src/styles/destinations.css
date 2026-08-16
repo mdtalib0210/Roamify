@@ -1,0 +1,823 @@
+/*==================================================
+DESTINATION HERO
+==================================================*/
+
+.dest-hero{
+
+    background:linear-gradient(135deg,#0F4C81,#2D7DD2);
+
+    padding:110px 0;
+
+    color:white;
+
+}
+
+.dest-hero-container{
+
+    display:grid;
+
+    grid-template-columns:1.2fr .8fr;
+
+    gap:70px;
+
+    align-items:center;
+
+}
+
+.dest-badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:rgba(255,255,255,.15);
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    margin-bottom:30px;
+
+    font-weight:600;
+
+}
+
+.dest-hero h1{
+
+    font-size:4rem;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.dest-hero p{
+
+    font-size:1.1rem;
+
+    line-height:1.9;
+
+    max-width:620px;
+
+    color:#e6eef7;
+
+}
+
+.dest-btn{
+
+    margin-top:40px;
+
+    background:#F59E0B;
+
+    color:white;
+
+    border:none;
+
+    padding:16px 34px;
+
+    border-radius:10px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.dest-btn:hover{
+
+    background:#d97706;
+
+    transform:translateY(-3px);
+
+}
+
+.dest-hero-right{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+.hero-card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+.hero-card h3{
+
+    font-size:2.3rem;
+
+    margin-bottom:12px;
+
+}
+
+.hero-card span{
+
+    color:#dbeafe;
+
+}
+
+@media(max-width:992px){
+
+.dest-hero-container{
+
+grid-template-columns:1fr;
+
+}
+
+.dest-hero-right{
+
+margin-top:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dest-hero h1{
+
+font-size:2.8rem;
+
+}
+
+.dest-hero-right{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*==================================================
+REGION TABS
+==================================================*/
+
+.region-tabs{
+
+    background:#ffffff;
+
+    padding:70px 0;
+
+}
+
+.region-heading{
+
+    text-align:center;
+
+    color:#0F4C81;
+
+    margin-bottom:35px;
+
+    font-size:2rem;
+
+}
+
+.tabs-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.region-tab{
+
+    padding:14px 32px;
+
+    border:2px solid #0F4C81;
+
+    background:white;
+
+    color:#0F4C81;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.region-tab:hover{
+
+    background:#0F4C81;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+
+/*==================================================
+FEATURED DESTINATIONS
+==================================================*/
+
+.featured-destinations{
+
+    padding:110px 0;
+
+    background:#f8fbff;
+
+}
+
+.featured-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:60px;
+
+}
+
+.featured-destination-card{
+
+    height:470px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    border-radius:24px;
+
+    cursor:pointer;
+
+}
+
+.featured-destination-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+.featured-destination-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.featured-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+    to top,
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.25),
+    transparent);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:28px;
+
+}
+
+.popular-tag{
+
+    align-self:flex-start;
+
+    background:#F59E0B;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:.8rem;
+
+    font-weight:700;
+
+}
+
+.location{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    color:#f1f5f9;
+
+    margin-bottom:12px;
+
+}
+
+.featured-info h3{
+
+    color:white;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
+}
+
+.featured-bottom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.featured-bottom small{
+
+    color:#ddd;
+
+}
+
+.featured-bottom h4{
+
+    color:white;
+
+    margin-top:6px;
+
+}
+
+.featured-bottom button{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#F59E0B;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.featured-bottom button:hover{
+
+    background:#0F4C81;
+
+}
+
+@media(max-width:992px){
+
+.featured-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/*==================================
+DESTINATION SECTIONS
+==================================*/
+
+.destination-section{
+
+    padding:110px 0;
+    
+    background:white;
+    
+    }
+    
+    .destination-section:nth-child(even){
+    
+    background:#f8fbff;
+    
+    }
+    
+    .destination-grid{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:30px;
+    
+    margin-top:60px;
+    
+    }
+    
+    .destination-card{
+    
+    overflow:hidden;
+    
+    border-radius:22px;
+    
+    position:relative;
+    
+    height:420px;
+    
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    
+    transition:.35s;
+    
+    }
+    
+    .destination-card:hover{
+    
+    transform:translateY(-8px);
+    
+    }
+    
+    .destination-card img{
+    
+    width:100%;
+    
+    height:100%;
+    
+    object-fit:cover;
+    
+    transition:.5s;
+    
+    }
+    
+    .destination-card:hover img{
+    
+    transform:scale(1.08);
+    
+    }
+    
+    .destination-overlay{
+    
+    position:absolute;
+    
+    inset:0;
+    
+    padding:28px;
+    
+    display:flex;
+    
+    flex-direction:column;
+    
+    justify-content:flex-end;
+    
+    background:linear-gradient(
+    
+    to top,
+    
+    rgba(0,0,0,.82),
+    
+    rgba(0,0,0,.18),
+    
+    transparent
+    
+    );
+    
+    }
+    
+    .destination-overlay span{
+    
+    display:flex;
+    
+    gap:8px;
+    
+    align-items:center;
+    
+    color:white;
+    
+    margin-bottom:10px;
+    
+    }
+    
+    .destination-overlay h3{
+    
+    color:white;
+    
+    font-size:2rem;
+    
+    margin-bottom:12px;
+    
+    }
+    
+    .destination-overlay p{
+    
+    color:#f3f4f6;
+    
+    margin-bottom:24px;
+    
+    line-height:1.6;
+    
+    }
+    
+    .destination-footer{
+    
+    display:flex;
+    
+    justify-content:space-between;
+    
+    align-items:center;
+    
+    }
+    
+    .destination-footer h4{
+    
+    color:white;
+    
+    margin-top:5px;
+    
+    }
+    
+    .destination-footer small{
+    
+    color:#ddd;
+    
+    }
+    
+    .destination-footer button{
+    
+    width:55px;
+    
+    height:55px;
+    
+    border:none;
+    
+    border-radius:50%;
+    
+    background:#F59E0B;
+    
+    color:white;
+    
+    cursor:pointer;
+    
+    font-size:1rem;
+    
+    transition:.3s;
+    
+    }
+    
+    .destination-footer button:hover{
+    
+    background:#0F4C81;
+    
+    }
+    
+    @media(max-width:992px){
+    
+    .destination-grid{
+    
+    grid-template-columns:1fr;
+    
+    }
+    
+    }
+
+/*==========================================
+TRAVEL INSPIRATION
+==========================================*/
+
+.travel-inspiration{
+
+    padding:110px 0;
+
+    background:#f8fbff;
+
+}
+
+.story-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:32px;
+
+    margin-top:60px;
+
+}
+
+.story-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(15,76,129,.08);
+
+    transition:.35s;
+
+}
+
+.story-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(15,76,129,.15);
+
+}
+
+.story-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.story-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.story-content{
+
+    padding:30px;
+
+}
+
+.story-content h3{
+
+    color:#0F4C81;
+
+    margin-bottom:15px;
+
+    font-size:1.5rem;
+
+}
+
+.story-content p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.story-content button{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:none;
+
+    border:none;
+
+    color:#F59E0B;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    transition:.3s;
+
+}
+
+.story-content button:hover{
+
+    color:#0F4C81;
+
+}
+
+@media(max-width:992px){
+
+.story-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/*==================================================
+DESTINATION EXPERIENCES
+==================================================*/
+
+.dest-exp-section {
+    padding: 110px 0;
+    background: #ffffff;
+}
+
+.dest-exp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+    width: 100%;
+}
+
+.dest-exp-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    border: 1px solid #e5edf6;
+    box-shadow: 0 12px 30px rgba(15, 76, 129, 0.08);
+    transition: 0.3s ease;
+}
+
+.dest-exp-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(15, 76, 129, 0.15);
+}
+
+.dest-exp-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 24px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #0F4C81, #2D7DD2);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 32px;
+}
+
+.dest-exp-card h3 {
+    color: #0F4C81;
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.dest-exp-card p {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+@media (max-width: 992px) {
+
+    .dest-exp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .dest-exp-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

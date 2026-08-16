@@ -1,0 +1,947 @@
+/* ==========================
+GLOBAL
+========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#07142b;
+}
+
+.container{
+max-width:1280px;
+margin:auto;
+padding:0 24px;
+}
+
+/* ==========================
+BREADCRUMB
+========================== */
+
+.breadcrumb-section{
+background:#07142b;
+padding:20px 0;
+}
+
+.breadcrumb-section .container{
+display:flex;
+gap:12px;
+font-size:14px;
+color:#98a7c7;
+}
+
+.breadcrumb-section strong{
+color:#ff9f1a;
+}
+
+/* ==========================
+HERO
+========================== */
+
+.hero-section{
+
+background:
+linear-gradient(135deg,#06152f,#0d2e69);
+
+padding:70px 0 120px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero-section::before{
+
+content:"";
+
+position:absolute;
+
+right:-250px;
+
+top:-250px;
+
+width:650px;
+
+height:650px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.04);
+
+}
+
+.hero-wrapper{
+
+display:grid;
+
+grid-template-columns:1fr 520px;
+
+gap:80px;
+
+align-items:center;
+
+position:relative;
+
+z-index:2;
+
+}
+
+/* ==========================
+LEFT
+========================== */
+
+.hero-chip{
+
+display:inline-block;
+
+padding:10px 20px;
+
+background:#113c77;
+
+border-radius:30px;
+
+color:#48efd1;
+
+font-size:13px;
+
+font-weight:700;
+
+letter-spacing:1px;
+
+margin-bottom:28px;
+
+}
+
+.hero-left h1{
+
+font-size:74px;
+
+font-weight:800;
+
+line-height:1.08;
+
+color:white;
+
+margin-bottom:28px;
+
+}
+
+.hero-left h1 span{
+
+color:#ff9f1a;
+
+font-style:italic;
+
+}
+
+.hero-left p{
+
+font-size:20px;
+
+line-height:1.9;
+
+color:#c6d5ef;
+
+margin-bottom:40px;
+
+}
+
+.hero-points{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:18px;
+
+}
+
+.hero-points div{
+
+color:white;
+
+font-size:17px;
+
+}
+
+/* ==========================
+BOOKING CARD
+========================== */
+
+.booking-card{
+
+background:#0f2654;
+
+padding:35px;
+
+border-radius:24px;
+
+box-shadow:0 25px 70px rgba(0,0,0,.45);
+
+border:1px solid rgba(255,255,255,.08);
+
+}
+
+.trip-tabs{
+
+display:flex;
+
+gap:12px;
+
+margin-bottom:30px;
+
+}
+
+.trip-tabs button{
+
+flex:1;
+
+height:52px;
+
+border:none;
+
+background:#18396f;
+
+color:white;
+
+border-radius:10px;
+
+font-size:15px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.trip-tabs .active{
+
+background:#2c63ff;
+
+}
+
+.booking-grid{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:18px;
+
+}
+
+.field,
+.search-field {
+    display:flex;
+    flex-direction:column;
+    position:relative;
+}
+
+.field label,
+.search-field label {
+    color:#b8c7e5;
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.field input,
+.field select,
+.search-field input {
+    height:54px;
+    background:#17396d;
+    border:none;
+    border-radius:10px;
+    padding:0 16px;
+    color:white;
+    font-size:15px;
+    outline:none;
+    width:100%;
+}
+
+.field input::placeholder{
+
+color:#c2d1eb;
+
+}
+
+.full{
+
+grid-column:1/3;
+
+}
+
+.booking-options{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:14px;
+
+margin:28px 0;
+
+}
+
+.booking-options label{
+
+color:#d2def5;
+
+font-size:14px;
+
+display:flex;
+
+gap:8px;
+
+align-items:center;
+
+}
+
+.search-flight-btn{
+
+width:100%;
+
+height:60px;
+
+background:#ff9f1a;
+
+border:none;
+
+border-radius:12px;
+
+font-size:18px;
+
+font-weight:700;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.search-flight-btn:hover{
+
+background:#ff8700;
+
+transform:translateY(-3px);
+
+}
+
+/* ==========================
+STATS
+========================== */
+
+.hero-stats{
+
+margin-top:-65px;
+
+position:relative;
+
+z-index:20;
+
+}
+
+.stats-wrapper{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+background:#11408a;
+
+border-radius:22px;
+
+overflow:hidden;
+
+box-shadow:0 25px 60px rgba(0,0,0,.35);
+
+}
+
+.stats-wrapper div{
+
+padding:42px;
+
+text-align:center;
+
+border-right:1px solid rgba(255,255,255,.12);
+
+}
+
+.stats-wrapper div:last-child{
+
+border:none;
+
+}
+
+.stats-wrapper h2{
+
+font-size:48px;
+
+color:white;
+
+margin-bottom:10px;
+
+}
+
+.stats-wrapper p{
+
+font-size:17px;
+
+color:#d8e4ff;
+
+}
+
+/* ==========================
+RESPONSIVE
+========================== */
+
+@media(max-width:1100px){
+
+.hero-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+.booking-card{
+
+max-width:700px;
+
+margin:auto;
+
+}
+
+.hero-left{
+
+text-align:center;
+
+}
+
+.hero-left h1{
+
+font-size:58px;
+
+}
+
+.hero-points{
+
+justify-content:center;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.hero-left h1{
+
+font-size:42px;
+
+}
+
+.booking-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.full{
+
+grid-column:auto;
+
+}
+
+.trip-tabs{
+
+flex-direction:column;
+
+}
+
+.stats-wrapper{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.stats-wrapper{
+
+grid-template-columns:1fr;
+
+}
+
+.hero-points{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ===========================================
+SECTION HEADINGS
+=========================================== */
+
+.section-heading{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-heading span{
+display:inline-block;
+padding:10px 22px;
+border-radius:40px;
+background:#123b74;
+color:#3de0c2;
+font-size:13px;
+font-weight:700;
+letter-spacing:1px;
+margin-bottom:20px;
+}
+
+.section-heading h2{
+font-size:46px;
+font-weight:800;
+color:#0d2857;
+margin-bottom:18px;
+}
+
+.section-heading p{
+max-width:720px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+color:#6d7b95;
+}
+
+/* ===========================================
+FEATURES
+=========================================== */
+
+.features-section{
+padding:120px 20px;
+background:#ffffff;
+}
+
+.features-grid{
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+}
+
+.feature-card{
+background:white;
+padding:45px 35px;
+border-radius:24px;
+text-align:center;
+box-shadow:0 15px 45px rgba(0,0,0,.08);
+transition:.35s;
+}
+
+.feature-card:hover{
+transform:translateY(-12px);
+box-shadow:0 25px 60px rgba(0,0,0,.15);
+}
+
+.feature-icon{
+width:90px;
+height:90px;
+border-radius:50%;
+background:#edf4ff;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:42px;
+margin:auto;
+margin-bottom:25px;
+}
+
+.feature-card h3{
+font-size:28px;
+color:#124690;
+margin-bottom:18px;
+}
+
+.feature-card p{
+font-size:17px;
+line-height:1.8;
+color:#66738b;
+}
+
+/* ===========================================
+POPULAR DEALS
+=========================================== */
+
+.deals-section{
+padding:120px 20px;
+background:#f6f9ff;
+}
+
+.deals-grid{
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:35px;
+}
+
+.deal-card{
+background:white;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+transition:.35s;
+}
+
+.deal-card:hover{
+transform:translateY(-12px);
+}
+
+.deal-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+display:block;
+}
+
+.deal-content{
+padding:28px;
+}
+
+.deal-content h3{
+font-size:28px;
+color:#124690;
+margin-bottom:12px;
+}
+
+.deal-content p{
+color:#777;
+margin-bottom:10px;
+}
+
+.deal-content h4{
+font-size:34px;
+color:#ff9817;
+margin-bottom:24px;
+}
+
+.deal-content button{
+width:100%;
+height:56px;
+border:none;
+border-radius:12px;
+background:#ff9817;
+color:white;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.deal-content button:hover{
+background:#ff8400;
+}
+
+/* ===========================================
+RESPONSIVE
+=========================================== */
+
+@media(max-width:1100px){
+
+.features-grid{
+grid-template-columns:1fr 1fr;
+}
+
+.deals-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:700px){
+
+.features-grid{
+grid-template-columns:1fr;
+}
+
+.deals-grid{
+grid-template-columns:1fr;
+}
+
+.section-heading h2{
+font-size:34px;
+}
+
+}
+/* ===================================
+AIRLINES
+=================================== */
+
+.airlines-section{
+padding:120px 20px;
+background:#ffffff;
+}
+
+.airlines-grid{
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.airline-card{
+height:120px;
+background:#f8fbff;
+border-radius:20px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+font-weight:700;
+color:#174a94;
+box-shadow:0 12px 35px rgba(0,0,0,.08);
+transition:.35s;
+cursor:pointer;
+}
+
+.airline-card:hover{
+transform:translateY(-8px);
+background:#174a94;
+color:white;
+}
+
+/* ===================================
+TESTIMONIALS
+=================================== */
+
+.testimonial-section{
+padding:120px 20px;
+background:#f5f8ff;
+}
+
+.testimonial-grid{
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.testimonial-card{
+background:white;
+padding:40px;
+border-radius:24px;
+box-shadow:0 18px 45px rgba(0,0,0,.08);
+transition:.35s;
+}
+
+.testimonial-card:hover{
+transform:translateY(-10px);
+}
+
+.testimonial-card p{
+font-size:18px;
+line-height:1.9;
+color:#5e6b82;
+margin-bottom:25px;
+}
+
+.testimonial-card h4{
+font-size:20px;
+color:#174a94;
+}
+
+/* ===================================
+FAQ
+=================================== */
+
+.faq-section{
+padding:120px 20px;
+background:white;
+}
+
+.faq-list{
+max-width:1000px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.faq-item{
+background:#f8fbff;
+padding:30px;
+border-radius:18px;
+box-shadow:0 12px 30px rgba(0,0,0,.06);
+}
+
+.faq-item h3{
+font-size:24px;
+color:#174a94;
+margin-bottom:15px;
+}
+
+.faq-item p{
+font-size:17px;
+line-height:1.8;
+color:#66758f;
+}
+
+/* ===================================
+CTA
+=================================== */
+
+.cta-section{
+padding:120px 20px;
+background:linear-gradient(135deg,#0b2e67,#2d7fe9);
+text-align:center;
+color:white;
+}
+
+.cta-section h2{
+font-size:52px;
+margin-bottom:20px;
+font-weight:800;
+}
+
+.cta-section p{
+font-size:20px;
+max-width:720px;
+margin:auto;
+margin-bottom:40px;
+line-height:1.8;
+opacity:.95;
+}
+
+.cta-section button{
+height:60px;
+padding:0 50px;
+border:none;
+border-radius:12px;
+background:#ff9b1d;
+color:white;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+.cta-section button:hover{
+background:#ff8600;
+transform:translateY(-3px);
+}
+
+/* ===================================
+RESPONSIVE
+=================================== */
+
+@media(max-width:1100px){
+
+.airlines-grid,
+.testimonial-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:700px){
+
+.airlines-grid,
+.testimonial-grid{
+grid-template-columns:1fr;
+}
+
+.cta-section h2{
+font-size:36px;
+}
+
+.cta-section p{
+font-size:17px;
+}
+
+.airline-card{
+font-size:20px;
+}
+
+}
+
+/* Autocomplete Suggestions Styles */
+.airport-suggestions {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 30;
+  max-height: 280px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.14);
+}
+
+.airport-suggestion {
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 12px;
+  border: 0;
+  border-bottom: 1px solid #ddd;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-family: inherit;
+}
+
+.airport-suggestion:last-child {
+  border-bottom: 0;
+}
+
+.airport-suggestion:hover {
+  background: #f5f8fc;
+}
+
+.airport-suggestion span {
+  min-width: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.airport-suggestion small {
+  display: block;
+  margin-top: 3px;
+  color: #666;
+  font-weight: 400;
+  white-space: normal;
+}
+
+.airport-suggestion strong {
+  flex: 0 0 auto;
+  color: #aa3bff;
+  font-size: 0.9rem;
+}
+
+.airport-suggestion.muted {
+  cursor: default;
+  color: #666;
+  justify-content: flex-start;
+}

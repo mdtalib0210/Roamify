@@ -1,0 +1,572 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+
+  width:100%;
+
+  padding:0 48px;
+
+  background:#0B2E59;
+
+  backdrop-filter:blur(16px);
+
+  box-shadow:
+  0 8px 30px rgba(0,0,0,.18);
+
+}
+
+.navbar-container{
+
+  height:82px;
+
+  display:flex;
+
+  justify-content:space-between;
+  padding:0 50px;
+  align-items:center;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+
+}
+
+.logo{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:12px;
+
+  text-decoration:none;
+
+  min-width:140px;
+
+  margin-right:32px;
+
+  margin-left:32px;
+
+}
+
+.logo-image{
+
+  height:70px;
+
+  width:auto;
+
+  display:block;
+
+  transition:.3s ease;
+
+}
+
+.logo:hover .logo-image{
+
+  transform:scale(1.05);
+
+}
+
+.logo-text{
+
+  display:flex;
+
+  align-items:center;
+
+  font-family:"League Spartan",sans-serif;
+
+  font-size:2rem;
+
+  font-weight:800;
+
+  letter-spacing:1.5px;
+
+}
+
+.logo-white{
+
+  color:#fff;
+
+}
+
+.logo-orange{
+
+  color:#F59E0B;
+
+}
+  
+  .logo:hover .logo-orange{
+  
+  color:#ffb42d;
+  
+  }
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:42px;
+
+  margin-left:80px;
+
+}
+
+.nav-links a {
+  color: rgba(255,255,255,0.85);
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.nav-btn {
+  border: none;
+  background: var(--accent);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.nav-btn:hover {
+  background: var(--accent-dark);
+}
+
+/* === MEGA MENU DROPDOWN CODE === */
+
+.dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+/* Blog button ko baaki nav links (Home, About) jaisa dikhane ke liye */
+.dropdown-trigger {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.85);
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: 0.3s;
+}
+
+.dropdown-trigger:hover {
+  color: white;
+}
+
+/* Dropdown ka main white box */
+.mega-menu {
+  position: absolute;
+  top: 105%; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 550px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 24px;
+  z-index: 100;
+  text-align: left;
+}
+
+/* 2-Column Grid Layout */
+.mega-menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Individual Blog Items */
+.mega-menu-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px; /* Box aur text ke beech ki spacing badhai hai */
+  text-decoration: none;
+  color: #333 !important; 
+  padding: 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.mega-menu-item:hover {
+  background-color: #f8fafc;
+}
+
+.mega-menu-item h4 {
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a; /* Darker, more professional text color */
+}
+
+.mega-menu-item p {
+  margin: 0;
+  font-size: 12px;
+  color: #64748b; /* Neutral subtext color */
+  line-height: 1.4;
+}
+
+/* Naya SVG Icon Box Styling */
+.menu-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px; 
+  height: 40px;
+  background-color: #f8fafc; 
+  border: 1px solid #e2e8f0; 
+  border-radius: 8px; 
+  flex-shrink: 0; 
+}
+
+/* View All Links Footer */
+.mega-menu-footer {
+  margin-top: 20px;
+  border-top: 1px solid #eaeaea;
+  padding-top: 15px;
+}
+
+.view-all-link {
+  color: #d93025 !important; /* Red color for 'View All' */
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.view-all-link:hover {
+  text-decoration: underline;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: 30px;
+}
+
+.login-btn {
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 8px 0;
+}
+
+.login-btn:hover {
+  color: #ffffff;
+}
+
+.register-btn {
+  text-decoration: none;
+  background: transparent;
+  color: white;
+  padding: 10px 18px;
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.navbar-container {
+  max-width: 1400px;
+  width: 92%;
+  margin: 0 auto;
+}
+.nav-links {
+  flex: 1;
+  justify-content: center;
+}
+
+
+.logo {
+  min-width: 180px;
+}
+
+
+.nav-actions {
+  flex-shrink: 0;
+}
+/*==========================
+FLIGHTS DROPDOWN
+===========================*/
+
+.flights-menu{
+
+  position:absolute;
+
+  top:150%;
+
+  left:50%;
+
+  transform:translateX(-50%);
+
+  width:270px;
+
+  background:white;
+
+  border-radius:12px;
+
+  box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+  padding:12px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:6px;
+
+  z-index:999;
+}
+
+.flights-menu a{
+
+  text-decoration:none;
+
+  color:#333;
+
+  padding:14px 16px;
+
+  border-radius:10px;
+
+  transition:.3s;
+
+  font-weight:500;
+}
+
+.flights-menu a:hover{
+
+  background:#f4f8fc;
+
+  color:var(--secondary);
+
+  padding-left:22px;
+}
+
+/*====================================================
+USER PROFILE DROPDOWN
+====================================================*/
+
+.user-dropdown{
+
+  position:relative;
+
+}
+
+.user-trigger{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:14px;
+
+  background:white;
+
+  border:1px solid #e8edf3;
+
+  border-radius:50px;
+
+  padding:8px 18px 8px 10px;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+}
+
+.user-trigger:hover{
+
+  box-shadow:0 10px 25px rgba(15,76,129,.12);
+
+  transform:translateY(-2px);
+
+}
+
+.avatar-circle{
+
+  width:42px;
+
+  height:42px;
+
+  border-radius:50%;
+
+  background:linear-gradient(135deg,#0F4C81,#2D7DD2);
+
+  color:white;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  font-weight:700;
+
+  font-size:1rem;
+
+}
+
+.user-info{
+
+  display:flex;
+
+  flex-direction:column;
+
+  text-align:left;
+
+}
+
+.user-info small{
+
+  color:#94a3b8;
+
+  font-size:.72rem;
+
+  line-height:1;
+
+}
+
+.user-info span{
+
+  color:#0F4C81;
+
+  font-weight:600;
+
+  margin-top:3px;
+
+}
+
+.arrow{
+
+  margin-left:8px;
+
+  color:#64748b;
+
+  font-size:.75rem;
+
+}
+
+.user-menu{
+
+  position:absolute;
+
+  right:0;
+
+  top:115%;
+
+  width:250px;
+
+  background:white;
+
+  border-radius:18px;
+
+  padding:12px;
+
+  box-shadow:0 20px 45px rgba(15,76,129,.15);
+
+  border:1px solid #edf2f7;
+
+  z-index:1000;
+
+  animation:userDropdown .25s ease;
+
+}
+
+.user-menu a{
+
+  display:block;
+
+  padding:14px 16px;
+
+  color:#334155;
+
+  text-decoration:none;
+
+  border-radius:12px;
+
+  transition:.25s;
+
+  font-weight:500;
+
+}
+
+.user-menu a:hover{
+
+  background:#f4f8fc;
+
+  color:#0F4C81;
+
+}
+
+.user-menu hr{
+
+  margin:10px 0;
+
+  border:none;
+
+  border-top:1px solid #edf2f7;
+
+}
+
+.explore-btn{
+
+  background:#F59E0B;
+
+  color:white;
+
+  border:none;
+
+  border-radius:10px;
+
+  padding:12px 22px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+}
+
+.explore-btn:hover{
+
+  background:#d97706;
+
+  transform:translateY(-2px);
+
+}
+
+@keyframes userDropdown{
+
+  from{
+
+      opacity:0;
+
+      transform:translateY(-10px);
+
+  }
+
+  to{
+
+      opacity:1;
+
+      transform:translateY(0);
+
+  }
+
+}
